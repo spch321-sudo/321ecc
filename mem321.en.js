@@ -18,7 +18,7 @@ const MEM_BANK = {
        pic: "A man walks up the stone steps leading to the temple, his steps very slow, a finger resting lightly on his lips, and his other hand holding a written promise." },
   6: { ask: ["The sight of the eyes is better than what?", 9, 9], cloze: ["wandering of the desire", "chasing after wind"],
        keys: [["Gift", "God gives riches, wealth, and honor, yet no power to eat of it; this is an evil disease", "6:1–6"], ["Appetite", "All the labor of man is for his mouth, and yet the appetite is not filled", "6:7–9"], ["Shadow", "A man spends all the days of his vain life like a shadow", "6:10–12"]],
-       pic: "A man sits in a room piled with treasure, holding an empty bowl; outside the window are a small vegetable garden and a beam of light, yet he keeps his head down and gazes into the distance." },
+       pic: "A man sits in a room piled with treasure, holding an empty bowl; outside the window are a small vegetable garden and a beam of light, yet he does not even look at them, but gazes into the distance." },
   7: { ask: ["What should you do in the day of prosperity, and what in the day of adversity?", 14, 14], cloze: ["day of prosperity", "day of adversity"],
        keys: [["Mourning", "It is better to go to the house of mourning than to go to the house of feasting", "7:1–6"], ["Patient", "The patient in spirit is better than the proud in spirit", "7:7–12"], ["Side by Side", "God has made prosperity and adversity side by side", "7:13–14"]],
        pic: "A pair of scales: on the left a lively feast, on the right a quiet house where people mourn the dead in silence; at the pivot of the scales an unseen hand holds it steady." },
